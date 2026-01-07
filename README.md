@@ -1,3 +1,6 @@
+## Auteur
+Mehdi Rezgui 3iwj
+
 # FitDash – Tableau de bord de suivi d’activité (statique)
 
 Version statique en JavaScript vanilla avec Web Components, localStorage et Chart.js.
@@ -23,7 +26,7 @@ python3 -m http.server 5173
 ## Outils
 - Web Components (sans framework)
 - Chart.js (CDN)
-- Stockage localStorage (en attendant Supabase)
+- Stockage Supabase
 
 ## Formule de calories
 Calories = MET × poids(kg) × durée(heures)
@@ -35,9 +38,8 @@ MET approximatifs: Musculation=5, Cardio=10, Yoga=3, Natation=8.
 - Realtime pour mettre à jour les graphiques en direct
 - Règles RLS pour isoler les données par utilisateur
 
-## Binôme
-- Nom Prénom 1 – email
-- Nom Prénom 2 – email
+## Auteur
+Mehdi Rezgui 3iwj
 
 ## Licence
 MIT
